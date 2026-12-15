@@ -1,0 +1,285 @@
+.github/scripts/fetch-capi-libs.sh
+  s_94617e18fc90e6::t_db179c55cfc10e 7
+.github/scripts/inspect-pe.py
+  s_94617e18fc90e6::t_a06ca1928d83fa 32-51
+.github/workflows/ci.yml
+  s_94617e18fc90e6::t_46992e6e3c01c8 21,56,92-107
+.github/workflows/ios-package-check.yml
+  s_94617e18fc90e6::t_e1a385c26e7627 47-54
+.github/workflows/model-tests.yml
+  s_94617e18fc90e6::t_d0e39d5eb55da2 22-25,46,106,151,243,277
+.github/workflows/native-release.yml
+  s_94617e18fc90e6::t_b6908da1f06ba0 41,50,67,70,73-76,78-82,269-277,314-315,318-323,358-359,362-369,484-500
+.github/workflows/pack-nuget.yml
+  s_94617e18fc90e6::t_a986cb4256fbee 128-131,134,220,282
+.github/workflows/upstream-watch.yml
+  s_94617e18fc90e6::t_aad40b7e66677e 74
+CHANGELOG.md
+  s_94617e18fc90e6::t_295a9e4a796d93 9-366
+CONTRIBUTING.md
+  s_94617e18fc90e6::t_2b00e3e61e56ab 78
+Directory.Build.props
+  s_94617e18fc90e6::t_bdea9f347521db 11,13,15
+LiteRtLmSharp.Extensions.AI/LiteRtChatClient.cs
+  s_94617e18fc90e6::t_a43cd0dc53d541 25-35,56-59,65-68,200-202,254-258,351-352,386-389,407-410,412-419,662-666,669,672-674,813-814,828-831,833-836,839,849
+LiteRtLmSharp.Extensions.AI/LiteRtChatClientServiceCollectionExtensions.cs
+  s_94617e18fc90e6::t_7376b0443ab73d 22-24
+LiteRtLmSharp.Extensions.AI/LiteRtChatMapping.cs
+  s_94617e18fc90e6::t_1f842274306b81 299-302,316-320,352-355,362-364,433,466-467,470-471,519-520,548-551,602-605,609-611,618-621,641
+LiteRtLmSharp.Extensions.AI/LiteRtChatOptions.cs
+  s_94617e18fc90e6::t_d7f88e2cb03fc1 44-46,58,75
+LiteRtLmSharp.Extensions.AI/LiteRtConversationBranching.cs
+  s_94617e18fc90e6::t_0acb1182f47ba2 61,70
+LiteRtLmSharp.Extensions.AI/LiteRtConversationStore.cs
+  s_94617e18fc90e6::t_f3187433c8dfc0 70,132-134
+LiteRtLmSharp.Extensions.AI/LiteRtStatefulConversationOptions.cs
+  s_94617e18fc90e6::t_c18e8c10847ec0 72-75,78-80,96-105,126-130
+LiteRtLmSharp.SemanticKernel/LiteRtKernelBuilderExtensions.cs
+  s_94617e18fc90e6::t_a06982146a9fe5 26-29
+LiteRtLmSharp.SemanticKernel/LiteRtPromptExecutionSettings.cs
+  s_94617e18fc90e6::t_a46eece93fcaaf 46-47,52,57,63,70
+LiteRtLmSharp.Tests/ContextOverflowGuardTests.cs
+  s_94617e18fc90e6::t_3f0ef11bd29a05 10,15,31,74,126-166,172,183,190-191,212,322-324,336,338-352
+LiteRtLmSharp.Tests/ConversationAbiTests.cs
+  s_94617e18fc90e6::t_597d574a63cc3c 1-723
+LiteRtLmSharp.Tests/DecodingOptionsTests.cs
+  s_94617e18fc90e6::t_73112086ab640b 10,328-368,490,492-494,617,620,623,625-626,722,835-914
+LiteRtLmSharp.Tests/EmbeddingTests.cs
+  s_94617e18fc90e6::t_c8c5ecdb5c9af5 8,63-192,241-245,261-262,602-607,612-613,615-647,649-659,661-668,670-678
+LiteRtLmSharp.Tests/EngineCoreAbiTests.cs
+  s_94617e18fc90e6::t_58f6ac15a38fe6 1-337
+LiteRtLmSharp.Tests/EngineImprovementsModelTests.cs
+  s_94617e18fc90e6::t_53d4d77787176d 9,188-199,210,215-217,227-228,231-243,256-259,271-272,403-404,406,488-489
+LiteRtLmSharp.Tests/ExecutionOptionsModelTests.cs
+  s_94617e18fc90e6::t_403f421a7afe17 8-11,44-49,107-154
+LiteRtLmSharp.Tests/ExtensionsAiContextLimitModelTests.cs
+  s_94617e18fc90e6::t_88b7d4afd52040 1-184
+LiteRtLmSharp.Tests/ExtensionsAiMappingTests.cs
+  s_94617e18fc90e6::t_5d64a16af3dda6 389-390,394-398,565-578,839-843,845
+LiteRtLmSharp.Tests/ExtensionsAiStatefulModelTests.cs
+  s_94617e18fc90e6::t_97f67bfe3eb4e0 5,16,136-141,206,217-222,233,252,256-260,272,288-315,371-374,376,400-405,413,433-438,446,747-749,823,942-943
+LiteRtLmSharp.Tests/LiteRtLmSharp.Tests.csproj
+  s_94617e18fc90e6::t_dd14d38ca6432f 8-11
+LiteRtLmSharp.Tests/ModelInfoEmbeddingAbiTests.cs
+  s_94617e18fc90e6::t_517a1d84b466c5 1-360
+LiteRtLmSharp.Tests/ModelSyncAbiTests.cs
+  s_94617e18fc90e6::t_0a11740ac64ee0 1-370
+LiteRtLmSharp.Tests/ModelSyncEngineModelTests.cs
+  s_94617e18fc90e6::t_6d544c5f5a0da6 1-313
+LiteRtLmSharp.Tests/ModelSyncFixtures.cs
+  s_94617e18fc90e6::t_46383c579a0a15 1-343
+LiteRtLmSharp.Tests/ModelSyncHttpFakes.cs
+  s_94617e18fc90e6::t_90ffa34bceff7e 1-250
+LiteRtLmSharp.Tests/ModelSyncHttpTests.cs
+  s_94617e18fc90e6::t_2ca4d5acaa87c5 1-639
+LiteRtLmSharp.Tests/ModelSyncInternalsTests.cs
+  s_94617e18fc90e6::t_56107ecebf4af2 1-305
+LiteRtLmSharp.Tests/ModelSyncNetworkTests.cs
+  s_94617e18fc90e6::t_65990bcee8a11b 1-45
+LiteRtLmSharp.Tests/ModelSyncPathTests.cs
+  s_94617e18fc90e6::t_ee583e4e30235c 1-348
+LiteRtLmSharp.Tests/ModelSyncTestSources.cs
+  s_94617e18fc90e6::t_d14887d4d5fca2 1-318
+LiteRtLmSharp.Tests/ModelSyncTests.cs
+  s_94617e18fc90e6::t_cb818c5446ad41 1-834
+LiteRtLmSharp.Tests/NativeErrorTests.cs
+  s_94617e18fc90e6::t_df2a91ef4be51b 8-9,48-69,84-88,97-100,108-110,115-117,120,176-177,187,295-302
+LiteRtLmSharp.Tests/NativeInteropTests.cs
+  s_94617e18fc90e6::t_eb9f920a5b4caf 128-129,891-893,904,1142,1168-1169,1273,1360-1363,1447-1448,1721,1790-1834,1853,1932-1936,1959-1961,1964,1981-1983,1986,1996-1998,2001-2002,2004-2005
+LiteRtLmSharp.Tests/SamplerDiagnosticsTests.cs
+  s_94617e18fc90e6::t_cb6c25d5591173 7-8
+LiteRtLmSharp.Tests/SessionAbiTests.cs
+  s_94617e18fc90e6::t_d9f75629431e35 1-171
+LiteRtLmSharp.Tests/SessionCheckpointModelTests.cs
+  s_94617e18fc90e6::t_f09f6a0302dba6 1-872
+LiteRtLmSharp.Tests/SessionCoreTests.cs
+  s_94617e18fc90e6::t_233ff32b1783fe 1-588
+LiteRtLmSharp.Tests/SessionDecodeModelTests.cs
+  s_94617e18fc90e6::t_f486f427c3ff24 1-753
+LiteRtLmSharp.Tests/SessionModelTests.cs
+  s_94617e18fc90e6::t_67a93b5b8a9fe7 1-298
+LiteRtLmSharp.Tests/SessionStateMachineTests.cs
+  s_94617e18fc90e6::t_0360996e491549 1-481
+LiteRtLmSharp.Tests/SessionStreamTests.cs
+  s_94617e18fc90e6::t_becb3bd7cb253d 1-560
+LiteRtLmSharp.Tests/SessionStressModelTests.cs
+  s_94617e18fc90e6::t_5985596440caa9 1-127
+LiteRtLmSharp.Tests/StatefulConversationMappingTests.cs
+  s_94617e18fc90e6::t_90454dc2714ca5 150,152,154,158,160-162
+LiteRtLmSharp.Tests/StreamTeardownModelTests.cs
+  s_94617e18fc90e6::t_f7ebf56db0bdb3 1-177
+LiteRtLmSharp.Tests/ThinkingOffModelTests.cs
+  s_94617e18fc90e6::t_41681f769b43d7 1-348
+LiteRtLmSharp/ExperimentalApis.cs
+  s_94617e18fc90e6::t_b5ccf5120ef210 1-24
+LiteRtLmSharp/LiteRtAttachment.cs
+  s_94617e18fc90e6::t_1c4d308f50b518 6-8,10-13,26-30,49,53-54,64-68,75-77,87-89
+LiteRtLmSharp/LiteRtBenchmarkInfo.cs
+  s_94617e18fc90e6::t_8474f9b31629f7 8-15,23-25,35-36,39-49
+LiteRtLmSharp/LiteRtCache.cs
+  s_94617e18fc90e6::t_86ad341f71cf9a 12-13,29-32,36-38
+LiteRtLmSharp/LiteRtContextGuard.cs
+  s_94617e18fc90e6::t_ec075f0cef9205 14-15,20-30,35-39,50,60-61,87-89,98,135-155
+LiteRtLmSharp/LiteRtContextOverflowException.cs
+  s_94617e18fc90e6::t_c63cda276ce920 4-5,8-17,19-23
+LiteRtLmSharp/LiteRtConversation.cs
+  s_94617e18fc90e6::t_7925984b9ffb38 3,12-16,20-50,85-87,115-119,124,145-151,168-175,180-186,190-194,200-201,203-204,210-211,213-214,218-221,223-231,234-235,237-239,242-244,247-249,252-254,257-259,262-264,267-269,272-274,276,278-281,294-295,303-305,307-312,314,335,337-339,343-348,368-369,375-378,380-391,404-410,432-434,438-462,466,469-473,475,480-489,492-541,545-553,568-580,588-591,594-598,606-616,633,640-642,647-648,652-654,656-661,666-667,686-687,725,741-742,781-784,791-792,798-819,825-826,864-865,873-911,915-917,921,926-927,941-943,960,962-963,983-985,989-992,994-995,1008-1053,1060-1062,1065-1066,1093-1101,1106-1113,1115,1120,1128-1138,1141-1145,1158,1177-1188,1199,1206-1216,1225,1227-1230,1237-1238,1240-1243,1260-1262,1264-1274,1276-1279,1282-1287,1348,1352-1354,1370-1377,1383-1385,1387-1389,1395-1400,1403-1417,1427-1432,1435-1443,1451-1459,1461-1466,1474-1476,1479-1481,1500-1501,1506-1509,1521-1538,1540-1544,1546-1551,1555-1559,1580-1586,1614-1623,1625,1627-1628,1630,1633,1638,1640-1642,1660-1665,1667-1673,1675-1693,1695-1698,1700,1702-1725,1727-1728,1733,1736,1742-1768,1782-1784,1787-1803,1805-1810,1826-1828,1830,1834-1837,1839,1846,1905-1909
+LiteRtLmSharp/LiteRtDecoding.cs
+  s_94617e18fc90e6::t_6c633a180fcd79 8,85,140,148-150,191-192,197-198
+LiteRtLmSharp/LiteRtEmbeddingEngine.cs
+  s_94617e18fc90e6::t_b59440a03e257b 19-20,54-55,72-75,86-98,102-104,106-108,110-112,114-116,118-120,122-124,126,129,271-275,298,305-306,308,311-314,321-332,345-353,360-362,366-367,371,373,377,381-383,385-409,418-421,456-457
+LiteRtLmSharp/LiteRtEngine.cs
+  s_94617e18fc90e6::t_347721e7616c7c 1,9,14-18,20-23,37-40,42,47,54-56,59-126,130-131,135-136,139-141,145-162,167-169,174,178-179,190-191,212-220,223,225-226,228-229,231-232,234-235,237-238,240-241,243-244,246-247,249-250,252-253,255-256,258-259,261-262,264-265,267-268,270-271,273-274,276-277,279-280,282-283,285,287-294,296-297,311-312,317,332-334,356,362,364,367-372,379-381,391-418,426-432,438-454,456-460,464-471,475,486-488,490-507,518-536,541-542,544-545,547,550-556,564,568-580,582-594,598,608-610,614-635,640-643,650-656,659-660,667-669,676-677
+LiteRtLmSharp/LiteRtEngineOptions.cs
+  s_94617e18fc90e6::t_ab0bba11be63ee 8-16,27,30-33,37,44,47-50,56,67-69,74-77,82-93,95-112,152,173-186,189,210-213,217-223,225-245,247-249,271-272,282,284-291,314,319-322,327-328,416-420,506,531,536-537,547,559-561,577-578,590-591,594-595,611-615,657-658,673-680,698,718,729-737,757-766,780-781,812-814,837-842
+LiteRtLmSharp/LiteRtException.cs
+  s_94617e18fc90e6::t_5eff01de46a528 6,23-27
+LiteRtLmSharp/LiteRtLmSharp.csproj
+  s_94617e18fc90e6::t_8cb1cb41295bea 29-33
+LiteRtLmSharp/LiteRtModelInfo.cs
+  s_94617e18fc90e6::t_42d793c210c493 2,15-17,32-40,44-46,69,74-75,102-104,106-113,118,120-121,123-126,128-133,135,137-147,156-159,166-205,209,215,217-220,223-224,226,230,239,243-258,261-268,270-271,274-276,278-281,286-289,291-292,294-298
+LiteRtLmSharp/LiteRtModelSync.cs
+  s_94617e18fc90e6::t_4bd181f47009c4 1-516
+LiteRtLmSharp/LiteRtModelSyncOptions.cs
+  s_94617e18fc90e6::t_6a49282ee912d2 1-24
+LiteRtLmSharp/LiteRtModelSyncPlan.cs
+  s_94617e18fc90e6::t_b7d8fce5211a8f 1-66
+LiteRtLmSharp/LiteRtModelSyncSource.cs
+  s_94617e18fc90e6::t_ab561dae018932 1-117
+LiteRtLmSharp/LiteRtModelUpdateResult.cs
+  s_94617e18fc90e6::t_facb23babaf95e 1-26
+LiteRtLmSharp/LiteRtSampler.cs
+  s_94617e18fc90e6::t_5934887cd07bf5 1-2,9-10,12-15,17,19-23,28-29,31-33,37-45,48,50-52,55-56,58-64,68-71,108-109,115-116,122-123,129-175
+LiteRtLmSharp/LiteRtSendOptions.cs
+  s_94617e18fc90e6::t_202b5742325751 10-11,34,40,46,78-81,89-104,133,136-139
+LiteRtLmSharp/LiteRtSession.cs
+  s_94617e18fc90e6::t_d48117134b5ecd 1-888
+LiteRtLmSharp/LiteRtSessionCheckpoint.cs
+  s_94617e18fc90e6::t_712e8106737fae 1-68
+LiteRtLmSharp/LiteRtSessionOptions.cs
+  s_94617e18fc90e6::t_2c083cddfa4305 1-38
+LiteRtLmSharp/LiteRtSessionState.cs
+  s_94617e18fc90e6::t_2786cb177fdc60 1-36
+LiteRtLmSharp/LiteRtTokenUnion.cs
+  s_94617e18fc90e6::t_2aa069a9f03e24 49-50,52,55-58,63-69,77-83
+LiteRtLmSharp/LiteRtTools.cs
+  s_94617e18fc90e6::t_39195f98289659 14-17,65,67-73,159-162,243,267,280-285,382
+LiteRtLmSharp/ModelSyncBridge.cs
+  s_94617e18fc90e6::t_8c504dcd5d2a7d 1-597
+LiteRtLmSharp/ModelSyncHttpSource.cs
+  s_94617e18fc90e6::t_d96e2705327885 1-237
+LiteRtLmSharp/Native/Handles.cs
+  s_94617e18fc90e6::t_4f25c10c5b34dc 104-107,114-116,119-121,158-220,266-267,297-300,305-306,320-321,357-376
+LiteRtLmSharp/Native/LiteRtLmNative.Embeddings.cs
+  s_94617e18fc90e6::t_c16db915d85064 6,15-19,21-22,30-35,37-38,44-45,47,50-53,55,58,60,63,65,67-69,71,76-78,80,87-89,91-92,95-98,100-101,106-108,110,116,118,121,123,126-128,130,133,135,143,145-149,151,157,159-163,165
+LiteRtLmSharp/Native/LiteRtLmNative.ModelInfo.cs
+  s_94617e18fc90e6::t_025abbff2913b0 6-9,12-17,19,25-26,28,30-31,33,35-36,38,40-41,43,45-47,49,51-52,54,56-57,59,61-62,64,66-67,69-70,72-74,76,78-81,83,85-87,89,91-95,97-98,100-103,105-106,108-110,112,114-116,118,120-123,125-126
+LiteRtLmSharp/Native/LiteRtLmNative.ModelSync.cs
+  s_94617e18fc90e6::t_aa7e2928cccd58 1-137
+LiteRtLmSharp/Native/LiteRtLmNative.Session.cs
+  s_94617e18fc90e6::t_3bcaa8994b1da1 1-166
+LiteRtLmSharp/Native/LiteRtLmNative.cs
+  s_94617e18fc90e6::t_2d273bc1b3a34b 7,9-10,12-20,25,27-33,35,37-42,44-47,55,62-65,67-69,71,73,78,80,84,86,89,91,93-97,99,102,104,106-109,111,116,118,123-124,126,129-130,132,135-138,140-141,144,146,148-152,154,157,159,162-163,165,168-173,175,178,180,183,185,188,190,192-193,195,197-198,200,204-206,208,217-220,222,235-238,240,244,246,248,250,252,254,256,258,260,264-266,268,270,272,275-277,279,282-284,286,289-290,292,296-298,300,308-309,311-313,315,317-319,321,323,325,327,329,332-335,337,339,341-342,346,348,352-355,357-358,364-366,368-369,372-373,375,378-379,381,383-385,387-388,390-391,397-400,402-404,406,412-414,416,424,426,430-432,434,438-439,441,445-446,448,453-454,456,461-467,469-474,476-477,484-486,488,496,498,501,503,506,508,511,513,515-517,519,527,529,532,534,536-538,540,546-548,550,553-556,558,566,568,574,576,579-587,589,591-592,598-603,605-618,620-623,625,627-634,636-657,660-664,666-671,673-675,677,679-686,688-695,697-701,703,714-717,719,721,723,725,727,729-731,733,735,737,739,741,743-745,747,749-753,755-757,759,761-765,769-772,774-777,779,785-787,789,791,793,795-798,800,807,809,813-814,819-821,823-825,827,829-833,835-837,839,841-843,845-848,850,852-853,856,858-862,887,896-903
+LiteRtLmSharp/Native/LoadedModelPaths.cs
+  s_94617e18fc90e6::t_c627e8ee737e3d 1-68
+LiteRtLmSharp/Native/ModelFilePath.cs
+  s_94617e18fc90e6::t_e4dc415efc3895 1-163
+LiteRtLmSharp/Native/NarrowPath.cs
+  s_94617e18fc90e6::t_2fd94f3bf6356e 7-15,18-161,163-172,174-175,177-191,194-199,202,204-208,210-211,215-224,227-232
+LiteRtLmSharp/Native/NativeApiVersion.cs
+  s_94617e18fc90e6::t_474f74660852c3 1-108
+LiteRtLmSharp/Native/NativeError.cs
+  s_94617e18fc90e6::t_9b29eb247bf081 7-9,12-21,25-27,29-38,40-46,48-51,54,56,58,61-79,81-94,100-101,116-119,141-143,145,173-175,189-190,211-214
+LiteRtLmSharp/Native/NativeLibraryResolver.cs
+  s_94617e18fc90e6::t_8b613ead42cf76 10-18,21-23,25-37,41-43,53-66,72-99,111-114,128,136,249-256
+LiteRtLmSharp/SessionStateMachine.cs
+  s_94617e18fc90e6::t_0be1848af3ecab 1-261
+LiteRtLmSharp/SessionStream.cs
+  s_94617e18fc90e6::t_1500ec2013bf33 1-458
+README.md
+  s_94617e18fc90e6::t_4a96ed04f96ace 30,32,42,54-55,64,67,77-85,121-122,172-180,185-195,200
+THIRD-PARTY-NOTICES.md
+  s_94617e18fc90e6::t_58288b49ba302d 31-87
+assets/release-card/README.md
+  s_94617e18fc90e6::t_2bc5e50f7b7994 1-42
+assets/release-card/base.css
+  s_94617e18fc90e6::t_c0821e8b92294f 1-17
+assets/release-card/card-code.html
+  s_94617e18fc90e6::t_56db1c0f66e779 1-22
+assets/release-card/card-list.html
+  s_94617e18fc90e6::t_0caa858f3cc4fe 1-33
+assets/release-card/render.sh
+  s_94617e18fc90e6::t_1bfa17ac0f581a 1-11
+docs/android.md
+  s_94617e18fc90e6::t_201d3d68166a5e 10-13,19-23,38-42,46-47,49,55-57,64-91,95-98,130-153,155-157,161-164,193
+docs/chat.md
+  s_94617e18fc90e6::t_334b7d4387b85c 49-55,71,75-80,90-105,110-111,120,128,139-157,176-184,196,204-207,210-220,238-239,253,257-259,263-274
+docs/conversation-state.md
+  s_94617e18fc90e6::t_33151e95063b80 74-75,98-101,123,145-148,188-194,201-210,212-214,217-229,232-241,264-266,272-280,284-287,299,301-302,304-307,322
+docs/embeddings.md
+  s_94617e18fc90e6::t_38b15edee55c1c 15-16,23-25,70,153,155,175-190,201-209
+docs/extensions-ai.md
+  s_94617e18fc90e6::t_542c9b33a11698 24-26,109,111-115,148,202-209,229-230,245-249,258-261,285-286,340,491,495-496,511-521,524-530,561-571,585-603,607,627-633,637-638,648-657,665,695-701,712,714-715
+docs/fork-updates.md
+  s_94617e18fc90e6::t_c87d793a24cca2 5-15,47
+docs/index.md
+  s_94617e18fc90e6::t_0a8341d53daf30 13,20-21,58-59,66-67
+docs/model-sync.md
+  s_94617e18fc90e6::t_e0b630961b755b 1-707
+docs/native-abi.md
+  s_94617e18fc90e6::t_46cda6a9f8b699 6,11-23,33-38,46-47,72-74,80-84,87-88,91-92,94-95,97-101,126-127,129-136,153-158,182-188,210-218,253-257,264-266,269-277,293-305,308-311,313-318,330-337,339-342,348-359,367-379,391,401-411,413,416-424,430-433,439-440,448-449,469-471,473,475-480,482-484,497,499,505,512-514,516-527,538,554-558,560-567,570,573-663,666-669
+docs/packaging.md
+  s_94617e18fc90e6::t_ba0738aed3c279 10,14,23-25,39-40,53,56,70-72
+docs/roadmap.md
+  s_94617e18fc90e6::t_0f13befd89052c 3-4,13-15,23-24,39,48-72,76-96,124-125,133-134,170-171,180-183,191-192,198,204-205,212-213,217-248,288-289,431-432,478,483-485,558-561,597-599,693,774-776,781-784,793-795,803-805,807-811,818,823-830,873-874,882,954-958,1106-1109
+docs/semantic-kernel.md
+  s_94617e18fc90e6::t_4746aacc573759 20-22,138-139,189-199,253,331-333
+docs/sessions.md
+  s_94617e18fc90e6::t_93db6bae450143 1-810
+docs/speculative-decoding.md
+  s_94617e18fc90e6::t_e37c67520192d4 6-9,12-14,22-33,53,58-60,71,92-100,114-117,122,127-142,201,204-206
+docs/toc.yml
+  s_94617e18fc90e6::t_019ef0d7c380c8 7-8,15-16
+packaging/LiteRtLmSharp.runtime.ios-arm64/LiteRtLmSharp.runtime.ios-arm64.csproj
+  s_94617e18fc90e6::t_d02a609e401cd0 20
+packaging/LiteRtLmSharp.runtime.ios-arm64/buildTransitive/LiteRtLmSharp.runtime.ios-arm64.targets
+  s_94617e18fc90e6::t_60cfb2fcd3dac0 13-15
+packaging/nuget-readme.md
+  s_94617e18fc90e6::t_1fc38b25d97be3 13-14,47-48
+samples/Console/Program.cs
+  s_94617e18fc90e6::t_aa4cba05643a38 26,137,162-163,173-182,184,240-249,253,255-257,358-359,382-385,407-409
+samples/Maui/LiteRtLmSharp.SampleMaui.csproj
+  s_94617e18fc90e6::t_ec2faa356c1c42 33-34
+samples/Maui/Pages/ChatPage.xaml.cs
+  s_94617e18fc90e6::t_b44a91f74f18ef 228-244,266-270,274,276-278
+samples/Maui/Pages/ModelsPage.xaml.cs
+  s_94617e18fc90e6::t_e4d8bbd5be1482 215-216
+samples/Maui/README.md
+  s_94617e18fc90e6::t_e094bb76279ef7 16-18,38,48-49,59-63
+samples/Maui/Services/EngineService.cs
+  s_94617e18fc90e6::t_1752bdc36a21cf 128-130
+samples/Maui/Services/ModelCatalog.cs
+  s_94617e18fc90e6::t_1efcf689e312db 5-13
+samples/Maui/Services/ModelStore.cs
+  s_94617e18fc90e6::t_dddd56347a4659 32-33
+samples/SemanticKernel/README.md
+  s_94617e18fc90e6::t_2f5d8a71243fc2 62,65-66
+scripts/check-capi.py
+  s_94617e18fc90e6::t_c281554deb3f8b 33,36,67,69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5297489ee65a6ffda077f0ec62712f367ecafa54",
+  "prompts": {},
+  "sessions": {
+    "s_94617e18fc90e6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "eb55ae1c-c9c4-4a9d-a819-7459f9ec1176",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Dzmitry Shchamialiou <dzmitry.shchamialiou@ventionteams.com>"
+    }
+  }
+}
