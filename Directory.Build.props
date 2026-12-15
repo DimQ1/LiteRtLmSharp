@@ -8,11 +8,11 @@
     the README compatibility table maps each release to the LiteRT-LM tag it was built against.
   -->
   <PropertyGroup>
-    <Version>1.5.0-dimq1.2</Version>
+    <Version>1.6.0-dimq1.1</Version>
     <!-- LiteRT-LM release tag whose official C API prebuilts the native packages ship (native-release.yml input). -->
-    <LiteRtLmVersion>v0.19.1</LiteRtLmVersion>
+    <LiteRtLmVersion>v0.20.1</LiteRtLmVersion>
     <!-- Shown on the nuget.org version page; update each release. Full history in CHANGELOG.md. -->
-    <PackageReleaseNotes>1.5.0-dimq1.2: LiteRT-LM v0.19.1 / C API 1.0.0, with Unicode metadata-path handling corrected for the runtime's mixed Windows encodings. Base and adapted LoRA conversations are isolated in this runtime; tests verify restoration of base weights. Includes the reviewed PR 15 engine fixes and all status/out-parameter bindings, checked native-size counters and borrowed stop-token ownership. Older native ABIs are rejected before use. Breaking from older fork APIs: Snapshot/Resume, NearGreedy and LiteRtSamplerNotSupportedException are removed; applications must keep text replay state for partial streamed continuation. Update managed and runtime packages together. Full notes: https://github.com/DimQ1/LiteRtLmSharp/blob/master/CHANGELOG.md</PackageReleaseNotes>
+    <PackageReleaseNotes>1.6.0-dimq1.1: native binaries move to LiteRT-LM v0.20.x (Google's official C API 1.1.0 prebuilts; v0.20.2 changed only the source build, so the v0.20.1 binaries are the current ones). Adds raw prefill-and-decode sessions with experimental checkpoints, experimental model sync, several chat engines per process (AllowMultipleEngines), TokenCountCached, IsCancelled and keyed chat clients. Greedy and TopK now decode as named on CPU and GPU. Keeps the fork's Unicode metadata-path handling for Windows. Update the managed and runtime packages together. Full notes: https://github.com/DimQ1/LiteRtLmSharp/blob/master/CHANGELOG.md</PackageReleaseNotes>
 
     <Authors>LiteRtLmSharp contributors</Authors>
     <Company>LiteRtLmSharp</Company>

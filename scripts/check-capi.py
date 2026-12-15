@@ -30,10 +30,10 @@ def kind(declaration, c=False):
     value_type = declaration.rsplit(" ", 1)[0].strip()
     value_type = re.sub(r"\s+", "", value_type)
     if "delegate*" in value_type:
-        if "unmanaged[Cdecl]<nint,nint,void>" not in value_type:
+        if not any(sig in value_type for sig in ("unmanaged[Cdecl]<nint,nint,void>", "unmanaged[Cdecl]<ulong,ulong,nint,nint,LiteRtStatusCode>")):
             raise ValueError(f"Unexpected callback convention: {declaration}")
         return "callback"
-    if c and value_type == "LiteRtLmStreamCallback":
+    if c and value_type in ("LiteRtLmStreamCallback", "LiteRtLmModelSyncRangeFetcherCallback"):
         return "callback"
     aliases = {
         "size_t": "nuint", "int32_t": "int", "uint32_t": "uint",
@@ -64,9 +64,9 @@ args = parser.parse_args()
 download = tempfile.TemporaryDirectory() if args.ref else None
 if args.ref:
     if not re.fullmatch(r"v\d+\.\d+\.\d+", args.ref):
-        parser.error("--ref must be a release tag, for example v0.19.1")
+        parser.error("--ref must be a release tag, for example v0.20.1")
     args.headers = pathlib.Path(download.name)
-    for name in ("engine", "conversation", "embedding_engine", "model_info", "error_reporter", "experimental"):
+    for name in ("engine", "conversation", "embedding_engine", "model_info", "error_reporter", "experimental", "model_sync"):
         url = f"https://raw.githubusercontent.com/google-ai-edge/LiteRT-LM/{args.ref}/c/{name}.h"
         urllib.request.urlretrieve(url, args.headers / f"{name}.h")
 if args.headers is None:

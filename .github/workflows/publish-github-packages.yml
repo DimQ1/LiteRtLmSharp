@@ -211,9 +211,7 @@ jobs:
           // P/Invoke: a package whose natives are missing or misplaced fails right here.
           LiteRtEngine.SetMinLogLevel(3);
           Console.WriteLine($"live engines={LiteRtEngine.LiveEngineCount}, multi-engine={new LiteRtEngineOptions { ModelPath = "unused" }.AllowMultipleEngines}");
-          try { LiteRtEngine.SetMinLogLevel(-123); throw new Exception("Native status was ignored."); }
-          catch (LiteRtException ex) when (ex.StatusCode == LiteRtStatusCode.InvalidArgument) { }
-          LiteRtEngine.SetMinLogLevel(3);
+          // C API 1.1 accepts any log level (1.0.0 rejected an out-of-range one), so the call above is the whole check.
           Console.WriteLine("NATIVE_OK");
           '@
           $program | Set-Content (Join-Path $dir 'Program.cs')
