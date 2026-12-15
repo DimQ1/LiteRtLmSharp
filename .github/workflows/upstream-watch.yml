@@ -34,6 +34,18 @@ jobs:
             echo "::error::Could not determine versions"; exit 1
           fi
 
+          # This fork has issues disabled, so the watcher cannot file or close any: report the state as a notice and succeed
+          # (a failing scheduled run since 2026-12-04 said "Could not determine versions" in its summary, but the version
+          # lookup worked; `gh issue list` was what failed).
+          if [ "$(gh repo view --json hasIssuesEnabled --jq .hasIssuesEnabled)" != "true" ]; then
+            if [ "$(printf '%s\n%s\n' "$latest" "$pinned" | sort -V | tail -n1)" = "$pinned" ]; then
+              echo "Up to date."
+            else
+              echo "::warning::Upstream LiteRT-LM $latest is newer than the pin $pinned (issues are disabled here, so no update issue is filed)."
+            fi
+            exit 0
+          fi
+
           # Close previously filed update issues that the current pin resolves: an issue is done
           # exactly when the version it announced is <= the pinned one (sort -V handles v-prefixed
           # semver; equality included).
