@@ -2,7 +2,17 @@
 
 This fork publishes NuGet packages to GitHub Packages and mirrors the same files in public GitHub
 releases. It does not publish to nuget.org or change the maintainer's `pr/engine-improvements` branch.
-Use suffixed versions such as `1.5.0-dimq1.2`, never an upstream stable version for a different build.
+Use suffixed versions such as `1.6.0-dimq1.1`, never an upstream stable version for a different build.
+
+## What changed in 1.6.0-dimq1.1
+
+- LiteRT-LM **v0.20.x**, C API **1.1.0**. The binaries are the official **v0.20.1** prebuilts (C API zip and
+  CLiteRTLM.xcframework of that release). v0.20.2 changed only the OSS Bazel source build and published no new
+  prebuilt, so there is no newer binary to ship; its Metal 31-buffer fix is already in the v0.20.1 prebuilts.
+- Merged upstream's `repin-v0.20.0` branch (sessions with checkpoints, model sync, C API 1.1.0 bindings,
+  "Greedy"/"TopK" decode as named on both backends). Windows metadata paths use upstream's NarrowPath.
+- `scripts/check-capi.py` checks the 203 imports against the C API 1.1.0 headers (including `model_sync.h`).
+- win-x64 ships `dxcompiler.dll` and `dxil.dll` in the runtime package: see the VoiceType deploy notes.
 
 ## What changed in 1.5.0-dimq1.2
 
@@ -34,7 +44,7 @@ Use suffixed versions such as `1.5.0-dimq1.2`, never an upstream stable version 
    `python scripts/check-capi.py <directory-containing-upstream-c-headers>`. A same-named export can
    still have a different ABI.
 3. Run **Native release** on this fork with the native tag, `source=auto`, the release's C API archive
-   version (`1.0.0` for 0.19.1), and `publish_release=true`. This verifies upstream asset digests,
+   version (`1.1.0` for 0.20.1: the zip is a v0.20.1 release asset), and `publish_release=true`. This verifies upstream asset digests,
    inspects binaries and publishes `native-<tag>` plus checksums/notices. The fork's repository variable
    `NATIVE_ASSETS_REPO` must be `DimQ1/LiteRtLmSharp`.
 4. `pwsh scripts/restore-natives.ps1` reads the pinned version automatically. Build and run the

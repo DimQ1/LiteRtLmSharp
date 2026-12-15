@@ -77,7 +77,9 @@ foreach ($r in $Rid) {
     Invoke-WebRequest "$base/$asset" -OutFile $file
 
     $actual = (Get-FileHash -Algorithm SHA256 $file).Hash.ToLower()
-    if (-not $checksums.ContainsKey($asset)) { throw "No checksum published for $asset" }
+    if (-not $checksums.ContainsKey($asset)) {
+        throw "checksums.txt of $tag has no entry for ${asset}; refusing to install it unverified."
+    }
     if ($checksums[$asset] -ne $actual) {
         throw "Checksum mismatch for ${asset}: expected $($checksums[$asset]), got $actual"
     }
