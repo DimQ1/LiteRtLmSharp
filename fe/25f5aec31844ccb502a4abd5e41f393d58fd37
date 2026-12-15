@@ -1,0 +1,14 @@
+.github/workflows/upstream-watch.yml
+  h_bf12368f7760a5 37-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fe25f5aec31844ccb502a4abd5e41f393d58fd37",
+  "prompts": {},
+  "humans": {
+    "h_bf12368f7760a5": {
+      "author": "Dzmitry Shchamialiou <dzmitry.shchamialiou@ventionteams.com>"
+    }
+  }
+}
